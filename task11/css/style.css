@@ -1,0 +1,280 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+   
+}
+body{
+    padding-inline: 30px;
+    
+}
+/* &&&&&&&&&&&&&&&&&&& NAVBAR &&&&&&&&&&&&&&*/
+main{
+    width: 100%;
+    
+    position: relative;
+  
+}
+nav{
+    position: absolute;
+   
+    width: 100%;
+    background-color: transparent;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+   padding-block: 15px ;
+
+
+}
+nav ul{
+   
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+  
+}
+nav ul li a{
+    text-decoration: none;
+    color: rgb(149, 149, 149);
+    font-size: 17px;
+    padding: 15px;
+    text-transform: capitalize;
+    font-weight: 700;
+    transition: 300ms;
+}
+nav li > a.active {
+  color: black;
+}
+nav ul li a:hover{
+   color: black;
+}
+.brand{
+    display: flex;
+    align-items: center;
+   
+    width: fit-content;
+    gap:10px;
+}
+
+.brand img{
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+.brand p{
+    letter-spacing: 1px;
+    font-weight: 600;
+    font-size: 20px;
+}
+nav .btn button , header .header-btn button{
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    text-transform: capitalize;
+    background-color: rgb(244, 143, 42);
+    padding: 12px 22px;
+    cursor: pointer;
+}
+/* &&&&&&&&&&HEADER&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+header{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.header-content{
+     width: 100%;
+    height: 100vh;
+    background-image: url(/images/chefs-2.jpg);
+    background-position: top right;
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+ 
+    align-items: center;
+    justify-content: space-between;
+    
+    
+   
+}
+.header-text h1{
+    font-weight: 800;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.header-text p{
+       color: rgb(149, 149, 149);
+       font-weight: 600;
+       width: 67%;
+       margin-block: 15px;
+       line-height: 1.2;
+        
+       
+}
+.header-text{
+    
+    width:50% ;
+   
+}
+
+.counter h2 span{
+    color:rgb(244, 143, 42) ;
+}
+.counter h2 {
+   font-size: 30px;
+}
+.counter span{
+ color: rgb(149, 149, 149);
+ text-transform: capitalize;
+}
+.counter div{
+    margin-bottom: 20px;
+}
+/* &&&&&&&&&&&&&&&&&& BREAKS&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+.break{
+    background-color: black;
+    height: 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    text-transform: capitalize;
+    color: white;
+   
+}
+.break i{
+    color: rgb(244, 143, 42);
+}
+/* &&&&&&&&&&&&&MENU&&&&&&&&&&&&&&&&&&&&& */
+.menu{
+    
+    width: 100%;
+   
+}
+.menu-content{
+    
+    width: 100%;
+
+}
+.menu-text{
+    
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.menu-content ul{
+    
+    list-style-type: none;
+    display: flex;
+    position: relative;
+    margin-right: 10px;
+
+   
+}
+.menu-content ul li a{
+   padding-inline: 10px;
+   text-transform: capitalize;
+   font-weight: 700;
+    color: rgb(149, 149, 149);
+    font-size: 17px;
+    position: relative;
+    transition: 300ms;
+    cursor: pointer;
+    
+   
+
+}
+.menu-content ul li a::after{
+    position: absolute;
+    display: block;
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: rgb(149, 149, 149);
+    transition: 300ms;
+}
+.menu-content ul li a:hover{
+    color: black;
+}
+.menu-content ul li a:hover::after{
+    background-color: black;
+}
+.menu-content li > a.active{
+    color: black;
+}
+.menu-content li > a.active::after{
+    background-color: black;
+}
+.menu-content li > a.active{
+    color: black;
+}
+.slider{
+    display: flex;
+}
+.icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color:rgb(244, 143, 42) ;
+    position: relative;
+}
+.icon i{
+    position: absolute;
+    transform:rotate(45deg);
+    font-size: 20px;
+    top: 15px;
+    left: 18px;
+    color: white;
+}
+.text h2{
+    font-size: 30px;
+}
+.text h3{
+    font-size: 27px;
+}
+/* &&&&&&&&&&&&&GALLERY&&&&&&&&&&&&&&&&&&&&&& */
+.gellary {
+ 
+    width: 100%;
+    padding-bottom: 50px;
+    
+    display: flex;
+    flex-wrap: wrap;
+ 
+    
+    justify-content: space-evenly;
+}
+.gellary .desh img{
+    display: block;
+    width: 100%;
+    height: 200px;
+
+    object-fit: contain;
+}
+.gellary .desh{
+   
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+
+    
+
+
+}
+.gellary .desh p{
+    font-weight: 600;
+    width: 75%;
+        
+}

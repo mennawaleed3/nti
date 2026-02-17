@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@layer base{
+    button{
+        @apply block bg-blue-950 text-[white] m-auto w-50 rounded-2xl my-4 p-2
+    }
+    li{
+        @apply hover:bg-[white] hover:text-black
+    }
+}
+@layer components{
+    .card{
+        @apply w-62.5 h-fit bg-[yellow] rounded-2xl overflow-hidden 
+    }
+}
+@layer theme{
+    .menna{
+        background-color: blueviolet;
+    }
+}

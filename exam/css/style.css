@@ -1,0 +1,169 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family:"Familjen Grotesk", sans-serif;
+      font-size: 20px;
+}
+/* &&&&&&&&&&&&&&&&&&&&&&             NAVBAR         &&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+main{
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+}
+nav{
+
+  
+    width:87.3% ;
+    height: 80px;
+    position: absolute;
+   z-index: 5555555555555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    top:21px
+}
+nav .brand{
+    /* background-color: blue; */
+    
+   width:  174.16px;
+   height: 40px;
+
+}
+nav .brand img{
+   width:  100%;
+   height:100%;
+
+}
+nav ul{
+  list-style-type: none;
+  display: flex;
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 15px;
+    font-weight: 400;
+  
+    line-height: 100%;
+    color: black;
+
+}
+nav .btn button{
+    outline: none;
+    border: none;
+    padding: 12px 36px;
+    background: linear-gradient(90deg, #00D1FF 0%, #1A83FF 100%);
+    border-radius: 100px;
+    font-weight: 600;
+   
+    
+
+
+}
+nav .items{
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 706px;
+   
+}
+/* &&&&&&&&&&&&&&&&&&&&&& HEADER &&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+header{
+    width: 100%;
+    height: 860px;
+   
+    /* background-color: red; */
+}
+.header-content{
+    position: relative;
+
+    width: 100%;
+    height: 860px;
+    background-color: white;
+      display: flex;
+      flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ gap: 50px;
+
+    
+}
+.header-content .circle{
+    z-index: 100;
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-width: 8px;
+    border-color: transparent;
+    border-style: solid;
+    border-radius: 50%;
+    background: linear-gradient(white,white) padding-box,linear-gradient(180deg, #4DFBFB 0%, #788EFF 100%)border-box;
+
+left: 50%;
+top: 50%;
+
+transform: translateX(-50%);
+top: 0px;
+
+
+
+}
+header .header-text{
+  
+   z-index: 500;
+    text-align: center;
+  
+  
+   
+  
+
+}
+header .header-text h1{
+
+    font-size: 96px;
+    font-weight: 600;
+    line-height: 100px;
+    letter-spacing: 2px;
+   width: 1090px;
+   height: 200px;
+
+}
+header .header-text p{
+    
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 2%;
+   width: 509px;
+   margin: auto;
+   height: 76px;
+
+}
+header .bottels{
+    /* background-color: brown; */
+     width:87.3% ;
+    display: flex;
+    justify-content: space-between;
+}
+header .right ,header .left{
+    position: relative;
+    width: 199px;
+    height:199px;
+    border-radius: 50%;
+background-image: linear-gradient(180deg, #4DFBFB 0%, #788EFF 100%);
+
+}
+header .right img,header .left img{
+    display: block;
+    width: 50.41px;
+    height: 132.67px;
+    object-fit: contain;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}

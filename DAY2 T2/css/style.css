@@ -1,0 +1,156 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* &&&&&&&&&&&&&&&&&&&&&& NAVBAR&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+nav{
+
+    position: fixed;
+    width: 100%;
+    padding-block: 10px;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+      font-weight: 700;
+      color: white;
+}
+.nav-content{
+  
+     width: 50%;
+}
+    
+nav h3{
+    text-transform:capitalize;
+   
+}
+nav ul{
+    width: 50%;
+       display: flex;
+     justify-content: space-evenly;
+ 
+    list-style-type: none;
+    text-transform: capitalize;
+}
+.nav-btn button{
+    outline: none;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 3px;
+        text-transform: capitalize;
+        color: white;
+        font-weight: 700;
+        margin-right: 10px;
+       
+ 
+}
+.join{
+    background-color: cornflowerblue;
+}
+.login{
+    background-color: transparent;
+
+}
+/* &&&&&&&&&&&&&&&&&&&&& MAIN &&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+.main{
+    width: 100%;
+    min-height: 100vh;
+    background-color:rgb(6, 6, 30);
+}
+.main-size{
+    width: 100%; 
+      min-height: 100vh;
+}
+.main-content{
+    width: 100%;
+     min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-inline: 50px;
+    justify-content: space-between;
+  
+}
+.main-text{
+   min-height: 100vh;
+ width: 25%;
+  align-content: center;
+
+    color: white;
+    ;
+    
+}
+.main-text span{
+    color: cornflowerblue;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+h1{
+    font-size: 50px;
+    margin-bottom: 25px;
+       letter-spacing: 1.5px;
+       line-height: 60px;
+}
+p{
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px; 
+    /* width: 57%; */
+    line-height: 1.5;
+    letter-spacing: 1px;
+   
+}
+
+
+.main-images{
+      position: relative;
+   z-index: 555;
+}
+.img1::before{
+    display: block;
+    content: "";
+    width: 80px;
+    height: 80px;
+    background-color: aquamarine;
+    position: absolute;
+    right: -20px;
+    top: -15px;
+    z-index: -1;
+}
+
+.img2{
+    position: absolute;
+bottom: -50px;
+left: -50px;
+
+}
+.img2 img{
+    border: 5px solid white;
+border-radius: 8px;
+}
+
+
+.main-btn button{
+      outline: none;
+
+     padding: 12px 40px;
+    
+       margin-right: 5px;
+       border-radius: 3px;
+      
+}
+.main-btn .get-btn{
+    border: none;
+    background-color: cornflowerblue;
+       color: white;
+   
+}
+.learn-btn{
+   border-color: cornflowerblue;
+      background-color: transparent; 
+      color: cornflowerblue;
+}
